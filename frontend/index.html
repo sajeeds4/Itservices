@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GMS IT Services & Consultancy - Transform Your Business</title>
+  <meta name="description"
+    content="GMS IT Services & Consultancy delivers innovative technology solutions that drive growth, efficiency, and competitive advantage for your business." />
+  <meta name="keywords"
+    content="IT services, web development, ERP solutions, digital marketing, cloud services, AI solutions, cybersecurity" />
+  <meta name="author" content="GMS IT Services & Consultancy" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="%VITE_SITE_URL%" />
+  <meta property="og:title" content="GMS IT Services & Consultancy - Transform Your Business" />
+  <meta property="og:description"
+    content="Innovative technology solutions that drive growth, efficiency, and competitive advantage for your business." />
+  <meta property="og:image" content="%VITE_SITE_URL%/og-image.png" />
+  <meta property="og:site_name" content="GMS IT Services & Consultancy" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="%VITE_SITE_URL%" />
+  <meta name="twitter:title" content="GMS IT Services & Consultancy - Transform Your Business" />
+  <meta name="twitter:description"
+    content="Innovative technology solutions that drive growth, efficiency, and competitive advantage for your business." />
+  <meta name="twitter:image" content="%VITE_SITE_URL%/og-image.png" />
+
+  <!-- SEO/UX -->
+  <link rel="canonical" href="%VITE_SITE_URL%" />
+  <meta name="theme-color" content="#0d1321" />
+
+  <script>
+    // Fallback to window.location.origin if %VITE_SITE_URL% isn't replaced at build time
+    (function () {
+      var placeholder = '%VITE_SITE_URL%';
+      var origin = window.location.origin;
+      var targets = [
+        { sel: 'meta[property="og:url"]', attr: 'content' },
+        { sel: 'meta[property="og:image"]', attr: 'content' },
+        { sel: 'meta[name="twitter:url"]', attr: 'content' },
+        { sel: 'meta[name="twitter:image"]', attr: 'content' },
+        { sel: 'link[rel="canonical"]', attr: 'href' }
+      ];
+      targets.forEach(function (t) {
+        var el = document.querySelector(t.sel);
+        if (!el) return;
+        var val = el.getAttribute(t.attr) || '';
+        if (!val || val.indexOf(placeholder) !== -1) {
+          el.setAttribute(t.attr, val ? val.replace(placeholder, origin) : origin);
+        }
+      });
+    })();
+  </script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>

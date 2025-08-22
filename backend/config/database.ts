@@ -1,0 +1,21 @@
+export default ({ env }) => ({
+  connection: {
+    client: env('DATABASE_CLIENT', 'sqlite'),
+    connection: env('DATABASE_CLIENT', 'sqlite') === 'sqlite'
+      ? {
+          filename: env('DATABASE_FILENAME', '.tmp/data.db'),
+        }
+      : {
+          host: env('DATABASE_HOST', 'localhost'),
+          port: env.int('DATABASE_PORT', 5432),
+          database: env('DATABASE_NAME', 'strapi'),
+          user: env('DATABASE_USERNAME', 'strapi'),
+          password: env('DATABASE_PASSWORD', 'strapi'),
+          ssl: env.bool('DATABASE_SSL', false) && {
+            rejectUnauthorized: env.bool('DATABASE_SSL_REJECT_UNAUTHORIZED', true),
+          },
+        },
+    useNullAsDefault: env('DATABASE_CLIENT', 'sqlite') === 'sqlite',
+    debug: false,
+  },
+});

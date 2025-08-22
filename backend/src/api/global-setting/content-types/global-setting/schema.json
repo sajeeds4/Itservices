@@ -1,0 +1,40 @@
+{
+  "kind": "singleType",
+  "collectionName": "global_settings",
+  "info": {
+    "singularName": "global-setting",
+    "pluralName": "global-settings",
+    "displayName": "Global Settings",
+    "description": "Site-wide configuration and settings"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "siteTitle": {
+      "type": "string",
+      "required": true,
+      "default": "GMS IT Services & Consultancy"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "footerText": {
+      "type": "text",
+      "required": false,
+      "default": "© 2024 GMS IT Services & Consultancy. All rights reserved."
+    },
+    "socialLinks": {
+      "type": "json",
+      "required": false
+    },
+    "defaultSEO": {
+      "type": "json",
+      "required": false
+    }
+  }
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#8B5CF6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="glassEffect" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.4" />
+      <stop offset="50%" style="stop-color:#FFFFFF;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0.1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Main logo shape -->
+  <rect x="8" y="8" width="48" height="48" rx="12" ry="12" fill="url(#logoGradient)" transform="rotate(12 32 32)"/>
+  
+  <!-- Glass overlay -->
+  <rect x="8" y="8" width="48" height="48" rx="12" ry="12" fill="url(#glassEffect)" transform="rotate(12 32 32)"/>
+  
+  <!-- Letter G -->
+  <text x="32" y="42" font-family="Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle" fill="white" transform="rotate(-12 32 32)">G</text>
+  
+  <!-- Subtle shadow -->
+  <rect x="10" y="10" width="48" height="48" rx="12" ry="12" fill="rgba(0,0,0,0.1)" transform="rotate(12 32 32)" opacity="0.3"/>
+</svg>
